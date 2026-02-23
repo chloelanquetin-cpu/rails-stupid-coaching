@@ -1,3 +1,28 @@
+body {
+  background: #0f0f0f;
+  color: #f5f0e8;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+input[type="text"] {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #444;
+  color: #f5f0e8;
+  outline: none;
+  padding: 0.5rem 0;
+  width: 100%;
+}
+
+input[type="text"]:focus {
+  border-bottom-color: #f5f0e8;
+}
+
+a { color: #888; }
+
 /*
  * This is a manifest file that'll be compiled into application.css.
  *
